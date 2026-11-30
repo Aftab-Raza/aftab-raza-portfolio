@@ -92,6 +92,16 @@ export default function Home() {
         <div><dt>Campus Ambassador</dt><dd>VIT</dd></div>
       </dl>
     </section>
+    <section id="music" aria-label="My music">
+      <details className="music-menu">
+        <summary>My music <span aria-hidden="true">⌃</span></summary>
+        <section aria-label="Music profiles" className="music-panel">
+          <h3>Music</h3><p>Outside of engineering, I’m a musician.</p>
+          <a href="https://open.spotify.com/artist/2zsijwoHJKhocp9irolQCK?si=G5xJO0GBQO-4zUFfPVtx9Q">Spotify <Arrow diagonal/></a>
+          <a href="https://www.youtube.com/@aftabmusic808">YouTube <Arrow diagonal/></a>
+        </section>
+      </details>
+    </section>
     <footer id="contact"><p className="mono section-label">06 / Contact</p>
       <div className="contact-main"><img className="portrait" src="/aftab-raza.jpg" width="150" height="150" alt="Aftab Raza" loading="lazy"/>
         <div><h2>Let’s talk<span>.</span></h2><p>For software engineering roles, research collaborations, or questions about my projects.</p>
@@ -100,14 +110,7 @@ export default function Home() {
           <a className="button contact-secondary" href={linkedin}>LinkedIn <Arrow diagonal/></a>
         </div></div>
       </div>
-      <div className="foot mono"><span>© Aftab Raza</span><a href="/Aftab-Raza-Resume.pdf" download>Résumé ↓</a><details className="music-menu">
-        <summary>My music <span aria-hidden="true">⌃</span></summary>
-        <section aria-label="Music profiles" className="music-panel">
-          <h3>Music</h3><p>Outside of engineering, I’m a musician.</p>
-          <a href="https://open.spotify.com/artist/2zsijwoHJKhocp9irolQCK?si=G5xJO0GBQO-4zUFfPVtx9Q">Spotify <Arrow diagonal/></a>
-          <a href="https://www.youtube.com/@aftabmusic808">YouTube <Arrow diagonal/></a>
-        </section>
-      </details><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div>
+      <div className="foot mono"><span>© Aftab Raza</span><a href="/Aftab-Raza-Resume.pdf" download>Résumé ↓</a><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div>
     </footer>
   </main>;
 }

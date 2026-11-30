@@ -59,18 +59,31 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
 .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .contact-secondary { background: #282a2d; border: 1px solid #656871; color: var(--paper); }
 .contact-secondary:hover { background: #35373b; }
-.music-menu { position: relative; }
+#music { padding: 14px var(--gutter); border-block: 1px solid var(--line); }
+.music-menu { position: relative; width: fit-content; }
 .music-menu summary { display: inline-flex; gap: 8px; align-items: center; cursor: pointer; padding: 9px 0; list-style: none; }
 .music-menu summary::-webkit-details-marker { display: none; }
 .music-menu[open] summary span { transform: rotate(180deg); }
 .music-menu summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-.music-panel { position: absolute; z-index: 2; bottom: calc(100% + 8px); right: 0; width: 258px; padding: 16px; background: #25272a; border: 1px solid #55585f; color: var(--paper); font: 16px/1.4 Genevra,Arial,sans-serif; letter-spacing: normal; text-transform: none; }
+.music-panel { position: absolute; z-index: 2; bottom: calc(100% + 8px); left: 0; width: min(258px,calc(100vw - 2 * var(--gutter))); padding: 16px; background: #25272a; border: 1px solid #55585f; color: var(--paper); font: 16px/1.4 Genevra,Arial,sans-serif; letter-spacing: normal; text-transform: none; }
 .music-panel h3 { font-size: 22px; margin: 0; }
 .music-panel p { margin: 6px 0 14px; }
 .music-panel a { display: flex; justify-content: space-between; background: #303236; border: 1px solid var(--line); margin-top: 6px; padding: 10px 12px; }
 @media(max-width:760px) {
   .trefoil { max-width: 430px; }
-  .foot { position: relative; }
-  .music-menu { position: static; }
-  .music-panel { right: auto; left: 0; width: min(258px,100%); }
+
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .about > div > p {
+      animation: about-paragraph-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 85%;
+    }
+  }
+}
+@keyframes about-paragraph-in {
+  from { opacity: .35; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
 }
