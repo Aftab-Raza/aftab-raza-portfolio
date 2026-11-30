@@ -34,10 +34,10 @@ export default function Home() {
       <div className="intro">
         <p className="mono kicker"><b/> Software engineer</p>
         <h1 id="name"><span>Hi, I’m</span><span>Aftab<span className="period">.</span></span></h1>
-        <p className="lede">I build software that helps people split expenses and developers test AI answers. At NIT Patna, I study how connected devices establish trust.</p>
+        <p className="lede">M.Tech student in Cybersecurity at NIT Patna with a strong foundation in programming, research, software development, and problem-solving using Data Structures and Algorithms (DSA). Have hands on experience in building practical applications and exploring new technologies, with a keen interest in developing efficient solutions to real world problems.</p>
         <div className="actions"><a className="button" href="#work">Explore my work <Arrow/></a><a className="text-link" href="/Aftab-Raza-Resume.pdf" download>Download résumé <Arrow/></a></div>
       </div>
-      <figure className="greeting"><img src="/greeting.webp" fetchPriority="high" width="1000" height="940" alt="Illustration of Aftab waving from behind his laptop"/></figure>
+      <figure className="trefoil"><img src="/silver-knot.webp" fetchPriority="high" width="960" height="960" alt="Silver trefoil knot with electric-blue reflections"/></figure>
     </section>
     <div className="meta mono"><span>Patna, India</span><span>Software <em>/</em> Machine learning <em>/</em> Security</span><a href="#work" aria-label="Scroll to selected work">Scroll ↓</a></div>
     <section id="work" className="section">
@@ -76,10 +76,10 @@ export default function Home() {
       <h2>Education<span>.</span></h2>
       <div className="degrees">
         <article><img src="/nit-patna.png" width="80" height="80" alt="NIT Patna emblem" loading="lazy"/>
-          <div><small className="mono">2025 – Present</small><h3>M.Tech in Cybersecurity</h3><p><a href="https://www.nitp.ac.in/">National Institute of Technology Patna ↗</a></p><small>CGPA 7.55</small></div>
+          <div><small className="mono">2025 – Present</small><h3>M.Tech in Cybersecurity</h3><p><a href="https://www.nitp.ac.in/">National Institute of Technology Patna ↗</a></p></div>
         </article>
         <article><img src="/manuu.png" width="80" height="80" alt="MANUU emblem" loading="lazy"/>
-          <div><small className="mono">2021 – 2025</small><h3>B.Tech in Computer Science and Engineering</h3><p><a href="https://manuu.edu.in/">Maulana Azad National Urdu University, Hyderabad ↗</a></p><small>CGPA 8.10</small></div>
+          <div><small className="mono">2021 – 2025</small><h3>B.Tech in Computer Science and Engineering</h3><p><a href="https://manuu.edu.in/">Maulana Azad National Urdu University, Hyderabad ↗</a></p></div>
         </article>
       </div>
     </section>
@@ -95,9 +95,19 @@ export default function Home() {
     <footer id="contact"><p className="mono section-label">06 / Contact</p>
       <div className="contact-main"><img className="portrait" src="/aftab-raza.jpg" width="150" height="150" alt="Aftab Raza" loading="lazy"/>
         <div><h2>Let’s talk<span>.</span></h2><p>For software engineering roles, research collaborations, or questions about my projects.</p>
-        <a className="email" href="mailto:aftabraza.ark16@gmail.com">aftabraza.ark16@gmail.com ↗</a></div>
+        <div className="contact-actions">
+          <a className="button email" href="mailto:aftabraza.ark16@gmail.com">aftabraza.ark16@gmail.com <Arrow diagonal/></a>
+          <a className="button contact-secondary" href={linkedin}>LinkedIn <Arrow diagonal/></a>
+        </div></div>
       </div>
-      <div className="foot mono"><span>© Aftab Raza</span><a href="/Aftab-Raza-Resume.pdf" download>Résumé ↓</a><a href={linkedin}>LinkedIn ↗</a><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div>
+      <div className="foot mono"><span>© Aftab Raza</span><a href="/Aftab-Raza-Resume.pdf" download>Résumé ↓</a><details className="music-menu">
+        <summary>My music <span aria-hidden="true">⌃</span></summary>
+        <section aria-label="Music profiles" className="music-panel">
+          <h3>Music</h3><p>Outside of engineering, I’m a musician.</p>
+          <a href="https://open.spotify.com/artist/2zsijwoHJKhocp9irolQCK?si=G5xJO0GBQO-4zUFfPVtx9Q">Spotify <Arrow diagonal/></a>
+          <a href="https://www.youtube.com/@aftabmusic808">YouTube <Arrow diagonal/></a>
+        </section>
+      </details><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div>
     </footer>
   </main>;
 }
