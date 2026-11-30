@@ -1,0 +1,24 @@
+.skill-browser { margin-top: clamp(28px, 4vw, 64px); }
+.skill-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-bottom: 10px; }
+.skill-heading { margin: 0; }
+.skill-heading button { width: 100%; min-height: 86px; height: 100%; display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 14px; padding: 18px clamp(16px,2vw,32px); font: inherit; font-size: clamp(21px,2.1vw,34px); letter-spacing: -.025em; text-align: left; color: var(--paper); cursor: pointer; background: linear-gradient(120deg,#303236,#27282b); border: 1px solid #53555b; }
+.skill-heading button:hover { border-color: #92959d; }
+.skill-heading button:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.skill-heading button[aria-expanded="true"] { box-shadow: inset 3px 0 var(--blue); }
+.skill-heading small { color: var(--muted); white-space: nowrap; }
+.skill-heading b { font: 24px Arial,sans-serif; color: #a5baff; }
+.skill-panel { grid-column: 1 / -1; grid-row: 2; }
+.skill-panel ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,165px),1fr)); gap: 8px; margin: 0; padding: 0 0 10px; }
+.skill-panel li { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; background: #191a1c; border: 1px solid var(--line); padding: 20px; }
+.skill-panel img { object-fit: contain; filter: grayscale(1); }
+.skill-repos { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: auto; font-size: 14px; }
+.skill-repos a { color: #a5baff; text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion:no-preference) { .skill-panel:not([hidden]) ul { animation: skills-in .22s ease-out both; } }
+@keyframes skills-in { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
+@media (max-width:760px) {
+  .skill-pair { grid-template-columns: minmax(0,1fr); }
+  .skill-panel { grid-row: auto; }
+  .skill-heading button { min-height: 68px; }
+  .skill-panel ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .skill-panel li { padding: 14px; overflow-wrap: anywhere; }
+}

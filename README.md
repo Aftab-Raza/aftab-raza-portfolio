@@ -14,3 +14,5 @@ Update your introduction, project descriptions, and contact links in `app/page.j
 
 ## Typography
 The private personal preview uses UI Creative’s Avoidance Genevra Regular demo. For professional publication, supply a webfont licensed for that use or replace the font. Designer: https://uicreative.net/products/avoidance-genevra-sans-serif-font-family
+
+Skill logos are bundled locally from Simple Icons and Chroma’s official documentation. Concept icons are original line drawings.

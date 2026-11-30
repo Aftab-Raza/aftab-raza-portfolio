@@ -1,3 +1,5 @@
+import SkillCards from './SkillCards';
+
 const github = 'https://github.com/Aftab-Raza';
 const linkedin = 'https://www.linkedin.com/in/aftabinhustle/';
 const projects = [
@@ -17,16 +19,6 @@ const otherRepos = [
   ['UNiMarker', 'UNiMarker'], ['UniMarker Attendance System', 'unimarker-attendance-system'],
   ['Netflix Data Analysis', 'Netfix-Data-Analysis'], ['Neat Code', 'Neat_code-A-swach-bharat-mission-app'],
   ['Rock Paper Scissors', 'Game---rock-paper-scissor'], ['Calculator', 'Calculator']
-];
-
-const skills = [
-  ['Programming', 'Python, C, C++'],
-  ['ML & deep learning', 'NumPy, pandas, PyTorch, scikit-learn, neural networks, model training and evaluation'],
-  ['Generative AI', 'LLMs, transformers, retrieval-augmented generation (RAG), vector databases (ChromaDB), MCP, agentic AI'],
-  ['Web technologies', 'HTML, CSS, JavaScript, Flask, MySQL, PostgreSQL, JWT'],
-  ['Cryptography & security', 'Lattice-based post-quantum cryptography, Saber KEM'],
-  ['Developer tools', 'Git, GitHub, Docker'],
-  ['Core subjects', 'Data structures and algorithms, computer networks, operating systems, database management systems, object-oriented programming, software engineering, system design']
 ];
 
 function Arrow({ diagonal = false }) {
@@ -70,7 +62,7 @@ export default function Home() {
     <section id="skills" className="section skills">
       <p className="mono section-label">02 / Skills</p>
       <h2>Technical skills<span>.</span></h2>
-      <dl>{skills.map(([category, items]) => <div key={category}><dt>{category}</dt><dd>{items}</dd></div>)}</dl>
+      <SkillCards/>
     </section>
     <section className="section about" id="about"><p className="mono section-label">03 / About</p>
       <div><h2>Beyond the code<span>.</span></h2>
@@ -82,3 +74,4 @@ export default function Home() {
     <footer id="contact"><p className="mono section-label">04 / Contact</p><h2>Let’s talk<span>.</span></h2><p>For software roles, research collaborations, or a question about my work.</p><a className="button" href={linkedin}>Connect on LinkedIn <Arrow diagonal/></a><div className="foot mono"><span>© Aftab Raza</span><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
   </main>;
 }
+
