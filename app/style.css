@@ -10,3 +10,23 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
 @media(max-width:380px){.brand i{display:none}nav{gap:12px}.meta{flex-wrap:wrap;padding-block:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after,*::before{animation:none!important;transition:none!important}.plate:hover img,.button:hover{transform:none}}
 
+
+.project { grid-template-columns: 36px minmax(0,.9fr) minmax(0,1.2fr) 98px; }
+.project-links { display: grid; gap: 8px; }
+.project-links a, .more-work a { width: fit-content; padding-block: 6px; }
+.project-links a:hover, .more-work a:hover { color: #92aaff; text-decoration: underline; }
+.more-work { border-block: 1px solid var(--line); }
+.more-work summary { cursor: pointer; padding: 22px 0; }
+.more-work summary span { margin-left: 10px; color: var(--muted); }
+.more-work ul { list-style: none; padding: 0 0 24px; margin: 0; display: grid; gap: 8px 24px; grid-template-columns: repeat(auto-fit,minmax(min(100%, 265px),1fr)); }
+.more-work a { display: inline-block; }
+.skills { border-top: 1px solid var(--line); background: #202123; }
+.skills dl { margin: 40px 0 0; }
+.skills dl > div { display: grid; grid-template-columns: minmax(180px,1fr) 2fr; gap: 32px; border-top: 1px solid var(--line); padding-block: 20px; }
+.skills dt { font-size: 21px; }
+.skills dd { margin: 0; color: #c4c5c8; max-width: 760px; }
+@media (max-width: 760px) {
+  .project { grid-template-columns: 24px minmax(0,1fr); }
+  .project-links { grid-column: 2; display: flex; flex-wrap: wrap; gap: 18px; }
+  .skills dl > div { grid-template-columns: 1fr; gap: 5px; }
+}
