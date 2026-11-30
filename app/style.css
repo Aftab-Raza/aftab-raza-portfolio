@@ -25,3 +25,34 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
   .project { grid-template-columns: 24px minmax(0,1fr); }
   .project-links { grid-column: 2; display: flex; flex-wrap: wrap; gap: 18px; }
 }
+
+.ar-mark { width: 50px; height: auto; }
+.greeting { margin: 0; align-self: end; width: 100%; max-width: 640px; justify-self: center; }
+.greeting img { display: block; width: 100%; height: auto; mask-image: linear-gradient(to bottom,black 85%,transparent 100%); }
+.degrees { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(20px,4vw,65px); margin-top: 48px; }
+.degrees article { border-top: 1px solid var(--line); display: flex; align-items: flex-start; gap: 22px; padding-top: 26px; }
+.degrees img { width: 75px; height: 75px; padding: 8px; object-fit: contain; background: #f4f4f0; border-radius: 5px; flex: none; }
+.degrees h3 { font-size: clamp(25px,2.5vw,42px); }
+.degrees p { margin: 10px 0; }
+.degrees small,.honors dd { color: var(--muted); }
+.degrees a:hover,.email:hover { text-decoration: underline; text-underline-offset: 4px; }
+.honors { background: #202123; }
+.honors dl { margin: 40px 0 0; }
+.honors dl div { border-top: 1px solid var(--line); padding: 19px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: baseline; }
+.honors dt { font-size: clamp(20px,2vw,30px); }
+.honors dd { margin: 0; }
+.contact-main { display: flex; align-items: center; gap: clamp(24px,4vw,70px); }
+.portrait { width: clamp(96px,13vw,200px); height: auto; border-radius: 50%; }
+.email { font-size: clamp(16px,2vw,30px); color: #c4d1ff; }
+.foot { flex-wrap: wrap; }
+@media(max-width:760px) {
+  .ar-mark { width: 34px; }
+  .actions { flex-wrap: wrap; gap: 15px; }
+  .greeting { max-width: 440px; }
+  .degrees { grid-template-columns: 1fr; }
+  .degrees img { width: 58px; height: 58px; }
+  .degrees article { gap: 14px; }
+  .honors dl div { grid-template-columns: 1fr; gap: 4px; }
+  .contact-main { flex-direction: column; align-items: flex-start; }
+  .foot { justify-content: flex-start; }
+}

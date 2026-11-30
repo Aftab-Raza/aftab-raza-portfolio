@@ -27,17 +27,17 @@ function Arrow({ diagonal = false }) {
 export default function Home() {
   return <main id="top">
     <a className="skip" href="#work">Skip to selected work</a>
-    <header><a className="brand" href="#top"><i aria-hidden="true">a/r</i> Aftab Raza</a>
+    <header><a className="brand" href="#top"><img className="ar-mark" src="/ar-monogram.svg" alt="" width="48" height="30"/> Aftab Raza</a>
       <nav aria-label="Primary"><a href="#work">Work</a><a href="#about">About</a><a className="nav-contact" href="#contact">Contact <Arrow diagonal/></a></nav>
     </header>
     <section className="hero" aria-labelledby="name">
       <div className="intro">
         <p className="mono kicker"><b/> Software engineer</p>
-        <h1 id="name" aria-label="Aftab Raza"><span>Aftab</span><span>Raza<span className="period">.</span></span></h1>
-        <p className="lede">I’m a software engineer pursuing an M.Tech in Cybersecurity at NIT Patna. I use Python, data structures, and machine learning to build tools for everyday problems.</p>
-        <div className="actions"><a className="button" href="#work">Explore my work <Arrow/></a><a className="text-link" href={github}>GitHub <Arrow diagonal/></a></div>
+        <h1 id="name"><span>Hi, I’m</span><span>Aftab<span className="period">.</span></span></h1>
+        <p className="lede">I build software that helps people split expenses and developers test AI answers. At NIT Patna, I study how connected devices establish trust.</p>
+        <div className="actions"><a className="button" href="#work">Explore my work <Arrow/></a><a className="text-link" href="/Aftab-Raza-Resume.pdf" download>Download résumé <Arrow/></a></div>
       </div>
-      <figure className="plate"><div className="art"><img src="/silver-knot.webp" width="960" height="960" alt="A ribbed silver trefoil knot reflecting a streak of electric blue"/><span className="register tl"/><span className="register tr"/><span className="register bl"/><span className="register br"/></div><figcaption><span>Fig. 01</span><span>Trefoil study</span></figcaption></figure>
+      <figure className="greeting"><img src="/greeting.webp" fetchPriority="high" width="1000" height="940" alt="Illustration of Aftab waving from behind his laptop"/></figure>
     </section>
     <div className="meta mono"><span>Patna, India</span><span>Software <em>/</em> Machine learning <em>/</em> Security</span><a href="#work" aria-label="Scroll to selected work">Scroll ↓</a></div>
     <section id="work" className="section">
@@ -66,10 +66,39 @@ export default function Home() {
     </section>
     <section className="section about" id="about"><p className="mono section-label">03 / About</p>
       <div><h2>Beyond the code<span>.</span></h2>
-        <p>I’m pursuing an M.Tech in Cybersecurity at NIT Patna after earning my B.Tech in Computer Science and Engineering at Maulana Azad National Urdu University. I built Paylet to simplify shared expenses and WiFi Switcher to automate network switching on campus.</p>
+        <p>My path into software engineering began at Maulana Azad National Urdu University in Hyderabad, where I earned my B.Tech in Computer Science and Engineering. Writing programs in C, C++, and Python taught me to break a problem into smaller pieces. Studying algorithms, operating systems, networks, and databases helped me see how those pieces work together.</p>
+        <p>I’m now pursuing an M.Tech in Cybersecurity at NIT Patna. My research looks at a question behind every connection: how does a server verify who is asking to connect? On campus, a simpler networking problem led me to build WiFi Switcher so I could stop switching connections by hand.</p>
+        <p>My interest in AI and machine learning also starts with practical questions. With Paylet, I wanted to log a shared expense simply by describing it. With RAGEval, I wanted to know whether the documents an AI system retrieves actually support the answer it gives.</p>
       </div>
     </section>
-    <footer id="contact"><p className="mono section-label">04 / Contact</p><h2>Let’s talk<span>.</span></h2><p>For software roles, research collaborations, or a question about my work.</p><a className="button" href={linkedin}>Connect on LinkedIn <Arrow diagonal/></a><div className="foot mono"><span>© Aftab Raza</span><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
+    <section className="section education" id="education">
+      <p className="mono section-label">04 / Education</p>
+      <h2>Education<span>.</span></h2>
+      <div className="degrees">
+        <article><img src="/nit-patna.png" width="80" height="80" alt="NIT Patna emblem" loading="lazy"/>
+          <div><small className="mono">2025 – Present</small><h3>M.Tech in Cybersecurity</h3><p><a href="https://www.nitp.ac.in/">National Institute of Technology Patna ↗</a></p><small>CGPA 7.55</small></div>
+        </article>
+        <article><img src="/manuu.png" width="80" height="80" alt="MANUU emblem" loading="lazy"/>
+          <div><small className="mono">2021 – 2025</small><h3>B.Tech in Computer Science and Engineering</h3><p><a href="https://manuu.edu.in/">Maulana Azad National Urdu University, Hyderabad ↗</a></p><small>CGPA 8.10</small></div>
+        </article>
+      </div>
+    </section>
+    <section className="section honors" id="achievements"><p className="mono section-label">05 / Recognition</p>
+      <h2>Achievements &amp; leadership<span>.</span></h2>
+      <dl>
+        <div><dt>GATE 2025</dt><dd>Qualified in Computer Science and Information Technology</dd></div>
+        <div><dt>Cambridge English Assessment</dt><dd>CEFR A2</dd></div>
+        <div><dt>Volunteering Certification</dt><dd>London Metropolitan University</dd></div>
+        <div><dt>Campus Ambassador</dt><dd>VIT</dd></div>
+      </dl>
+    </section>
+    <footer id="contact"><p className="mono section-label">06 / Contact</p>
+      <div className="contact-main"><img className="portrait" src="/aftab-raza.jpg" width="150" height="150" alt="Aftab Raza" loading="lazy"/>
+        <div><h2>Let’s talk<span>.</span></h2><p>For software engineering roles, research collaborations, or questions about my projects.</p>
+        <a className="email" href="mailto:aftabraza.ark16@gmail.com">aftabraza.ark16@gmail.com ↗</a></div>
+      </div>
+      <div className="foot mono"><span>© Aftab Raza</span><a href="/Aftab-Raza-Resume.pdf" download>Résumé ↓</a><a href={linkedin}>LinkedIn ↗</a><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div>
+    </footer>
   </main>;
 }
 
