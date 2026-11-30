@@ -66,9 +66,7 @@ export default function Home() {
     </section>
     <section className="section about" id="about"><p className="mono section-label">03 / About</p>
       <div><h2>Beyond the code<span>.</span></h2>
-        <p>I’m Aftab Raza. I earned my B.Tech in Computer Science and Engineering at Maulana Azad National Urdu University, Hyderabad, in 2025. I’m now pursuing my M.Tech in Cybersecurity at NIT Patna, where I study how connected devices authenticate users.</p>
-        <p>Some of my projects start with a small frustration. After a shared expense, the total on a receipt tells you very little about who still owes what. I built Paylet to record the expense, split it, and keep track of the balance.</p>
-        <p>WiFi Switcher started on campus. I wanted to use college Wi-Fi for YouTube and my hotspot for other sites. Once I could describe when I needed each connection, I could write a tool to make that switch for me.</p>
+        <p>I’m pursuing an M.Tech in Cybersecurity at NIT Patna after earning my B.Tech in Computer Science and Engineering at Maulana Azad National Urdu University. I built Paylet to simplify shared expenses and WiFi Switcher to automate network switching on campus.</p>
       </div>
     </section>
     <footer id="contact"><p className="mono section-label">04 / Contact</p><h2>Let’s talk<span>.</span></h2><p>For software roles, research collaborations, or a question about my work.</p><a className="button" href={linkedin}>Connect on LinkedIn <Arrow diagonal/></a><div className="foot mono"><span>© Aftab Raza</span><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
