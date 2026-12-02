@@ -88,7 +88,7 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
 .music-panel p { grid-column:1/-1; }
 .music-panel a { display:flex; justify-content:space-between; padding:24px; background:#25272a; border:1px solid var(--line); transition:border-color .2s,background .2s; }
 .music-panel a:hover,.music-panel a:focus-visible { border-color:var(--blue); background:#30333b; }
-.binary-intro { pointer-events:none; position:fixed; inset:0; z-index:99; background:#171819; color:var(--paper); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; white-space:pre; font:26px monospace; animation:intro-out .2s .72s both; }
+.binary-intro { pointer-events:none; position:fixed; inset:0; z-index:99; background:#171819; color:var(--paper); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; white-space:pre; font:26px monospace; animation:intro-out .4s 3.1s both; }
 .binary-intro i { position:absolute; width:2px; height:1em; background:var(--blue); }
 @keyframes intro-out { to { opacity:0; } }
 @media(prefers-reduced-motion:no-preference) {

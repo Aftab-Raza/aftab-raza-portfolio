@@ -15,7 +15,7 @@ export default function BinaryIntro() {
       if (step === 0) sessionStorage.setItem('ar-intro', 'seen');
       setFrame(step);
       step += 1;
-      timer = step <= name.length ? setTimeout(advance, 70) : setTimeout(() => setFrame(null), 240);
+      timer = step <= name.length ? setTimeout(advance, 280) : setTimeout(() => setFrame(null), 700);
     }
     timer = setTimeout(advance, 0);
     return () => clearTimeout(timer);
