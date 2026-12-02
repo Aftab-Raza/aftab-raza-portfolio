@@ -88,11 +88,26 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
 .music-panel p { grid-column:1/-1; }
 .music-panel a { display:flex; justify-content:space-between; padding:24px; background:#25272a; border:1px solid var(--line); transition:border-color .2s,background .2s; }
 .music-panel a:hover,.music-panel a:focus-visible { border-color:var(--blue); background:#30333b; }
-.binary-intro { pointer-events:none; position:fixed; inset:0; z-index:99; background:#171819; color:var(--paper); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; white-space:pre; font:26px monospace; animation:intro-out .4s 3.1s both; }
-.binary-intro i { position:absolute; width:2px; height:1em; background:var(--blue); }
-@keyframes intro-out { to { opacity:0; } }
+.binary-intro { display:none; }
+
+
 @media(prefers-reduced-motion:no-preference) {
   :target h2 { text-decoration:underline transparent; text-underline-offset:.12em; text-decoration-thickness:2px; animation:arrival 1.1s ease both; }
   @keyframes arrival { 30% { text-decoration-color:var(--blue); } }
 }
 @media(prefers-reduced-motion:reduce) { .binary-intro { display:none; } }
+
+@media(prefers-reduced-motion:no-preference) {
+  .play-intro .binary-intro { position:fixed; inset:0; z-index:99; pointer-events:none; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:22px; background:#171819; color:var(--paper); font:26px monospace; animation:intro-out .4s 3.1s forwards; }
+  .intro-name::before { white-space:pre; content:"01010 1010"; animation:decode-name 2.8s steps(1,end) forwards; }
+  .intro-name::after { content:""; display:inline-block; height:1em; width:2px; margin-left:2px; background:var(--blue); vertical-align:text-bottom; }
+  @keyframes decode-name {
+    0% { content:"01010 1010"; } 10% { content:"A1010 0101"; } 20% { content:"Af010 1010"; }
+    30% { content:"Aft10 0101"; } 40% { content:"Afta0 1010"; } 50% { content:"Aftab 0101"; }
+    65% { content:"Aftab R101"; } 75% { content:"Aftab Ra10"; } 85% { content:"Aftab Raz1"; } 100% { content:"Aftab Raza"; }
+  }
+  @keyframes intro-out { from { opacity:1; } to { opacity:0; visibility:hidden; } }
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .trefoil img { transform:perspective(800px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)); transition:transform .22s ease-out; }
+}

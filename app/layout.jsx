@@ -1,5 +1,5 @@
 import './style.css';
-import BinaryIntro from './BinaryIntro';
+import BinaryIntro, { IntroSetup } from './BinaryIntro';
 
 export const metadata = {
   icons: { icon: '/ar-monogram.svg' },
@@ -8,5 +8,6 @@ export const metadata = {
 };
 
 export default function Layout({ children }) {
-  return <html lang="en"><body><BinaryIntro/>{children}</body></html>;
+  return <html lang="en" suppressHydrationWarning><head><IntroSetup/></head><body><BinaryIntro/>{children}</body></html>;
 }
+
