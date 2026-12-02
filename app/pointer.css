@@ -1,0 +1,14 @@
+.cursor-trail,.pointer-ripple { display:none; }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .cursor-trail { display:block; position:fixed; inset:0; pointer-events:none; z-index:90; opacity:0; }
+  .cursor-trail[data-visible] { opacity:1; }
+  .cursor-trail i { position:absolute; left:-8px; top:-8px; width:16px; height:16px; border:1px solid #95afff; border-radius:50%; transform:translate3d(var(--x,0px),var(--y,0px),0); transition:transform 75ms ease-out; }
+  .cursor-trail i + i { width:4px; height:4px; left:-2px; top:-2px; background:#95afff; opacity:.55; transition-duration:120ms; }
+  .cursor-trail i:last-child { opacity:.25; transition-duration:175ms; }
+  .pointer-ripple { display:block; pointer-events:none; position:fixed; z-index:91; width:42px; height:42px; margin:-21px; border:1px solid #8aaaff; border-radius:50%; }
+  .button,.nav-contact { translate:calc(var(--mx,0)*4px) calc(var(--my,0)*3px); transition:translate .18s ease-out,background .2s; }
+  .skill-heading button,.skill-panel li,.music-panel a { transform:perspective(750px) rotateX(calc(var(--my,0)*-3deg)) rotateY(calc(var(--mx,0)*4deg)); transition:transform .18s ease-out,border-color .18s; }
+  .skill-panel li:hover { border-color:#718acc; }
+  .hero .intro { translate:calc(var(--px,0)*-5px) calc(var(--py,0)*-4px); transition:translate .28s ease-out; }
+  .hero .trefoil { translate:calc(var(--px,0)*18px) calc(var(--py,0)*12px); transition:translate .28s ease-out; }
+}

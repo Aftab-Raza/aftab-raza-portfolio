@@ -1,4 +1,5 @@
 import './style.css';
+import PointerEffects from './PointerEffects';
 import BinaryIntro, { IntroSetup } from './BinaryIntro';
 
 export const metadata = {
@@ -8,6 +9,7 @@ export const metadata = {
 };
 
 export default function Layout({ children }) {
-  return <html lang="en" suppressHydrationWarning><head><IntroSetup/></head><body><BinaryIntro/>{children}</body></html>;
+  return <html lang="en" suppressHydrationWarning><head><IntroSetup/></head><body><BinaryIntro/>{children}<PointerEffects/></body></html>;
 }
+
 
