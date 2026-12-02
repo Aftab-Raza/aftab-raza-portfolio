@@ -33,7 +33,7 @@ export default function Home() {
     </header>
     <section className="hero" aria-labelledby="name">
       <div className="intro">
-        <p className="mono kicker"><b/> Software engineer</p>
+        <p className="mono kicker"><span className="role-reveal"><span>Software Engineer</span></span></p>
         <h1 id="name"><span>Hi, I’m</span><span>Aftab<span className="period">.</span></span></h1>
         <p className="lede">M.Tech student in <strong>Cybersecurity</strong> at <strong>NIT Patna</strong> with a strong foundation in programming, research, software development, and problem-solving using programming skills. Have hands on experience in building practical applications and exploring new technologies, with a keen interest in developing efficient solutions to real world problems.</p>
         <div className="actions"><a className="button" href="#work">Explore my work <Arrow/></a><a className="text-link" href="/Aftab-Raza-Resume.pdf" download>Download résumé <Arrow/></a></div>
@@ -116,5 +116,6 @@ export default function Home() {
     </footer>
   </main>;
 }
+
 
 
