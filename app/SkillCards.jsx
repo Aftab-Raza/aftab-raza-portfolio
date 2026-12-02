@@ -53,7 +53,7 @@ function Mark({ icon }) {
 }
 
 export default function SkillCards() {
-  const [open, setOpen] = useState(0);
+  const [open, setOpen] = useState(null);
   return <div className="skill-browser">
     {Array.from({length: Math.ceil(groups.length / 2)}, (_, row) => (
       <div className="skill-pair" key={row}>

@@ -34,7 +34,7 @@ export default function Home() {
       <div className="intro">
         <p className="mono kicker"><b/> Software engineer</p>
         <h1 id="name"><span>Hi, I’m</span><span>Aftab<span className="period">.</span></span></h1>
-        <p className="lede">M.Tech student in Cybersecurity at NIT Patna with a strong foundation in programming, research, software development, and problem-solving using Data Structures and Algorithms (DSA). Have hands on experience in building practical applications and exploring new technologies, with a keen interest in developing efficient solutions to real world problems.</p>
+        <p className="lede">M.Tech student in <strong>Cybersecurity</strong> at <strong>NIT Patna</strong> with a strong foundation in programming, research, software development, and problem-solving using programming skills. Have hands on experience in building practical applications and exploring new technologies, with a keen interest in developing efficient solutions to real world problems.</p>
         <div className="actions"><a className="button" href="#work">Explore my work <Arrow/></a><a className="text-link" href="/Aftab-Raza-Resume.pdf" download>Download résumé <Arrow/></a></div>
       </div>
       <figure className="trefoil"><img src="/silver-knot.webp" fetchPriority="high" width="960" height="960" alt="Silver trefoil knot with electric-blue reflections"/></figure>
@@ -65,11 +65,11 @@ export default function Home() {
       <SkillCards/>
     </section>
     <section className="section about" id="about"><p className="mono section-label">03 / About</p>
-      <div><h2>Beyond the code<span>.</span></h2>
+      <details className="fold"><summary><h2>Beyond the code<span>.</span></h2></summary><div>
         <p>My path into software engineering began at Maulana Azad National Urdu University in Hyderabad, where I earned my B.Tech in Computer Science and Engineering. Writing programs in C, C++, and Python taught me to break a problem into smaller pieces. Studying algorithms, operating systems, networks, and databases helped me see how those pieces work together.</p>
         <p>I’m now pursuing an M.Tech in Cybersecurity at NIT Patna. My research looks at a question behind every connection: how does a server verify who is asking to connect? On campus, a simpler networking problem led me to build WiFi Switcher so I could stop switching connections by hand.</p>
         <p>My interest in AI and machine learning also starts with practical questions. With Paylet, I wanted to log a shared expense simply by describing it. With RAGEval, I wanted to know whether the documents an AI system retrieves actually support the answer it gives.</p>
-      </div>
+      </div></details>
     </section>
     <section className="section education" id="education">
       <p className="mono section-label">04 / Education</p>
@@ -92,17 +92,18 @@ export default function Home() {
         <div><dt>Campus Ambassador</dt><dd>VIT</dd></div>
       </dl>
     </section>
-    <section id="music" aria-label="My music">
-      <details className="music-menu">
-        <summary>My music <span aria-hidden="true">⌃</span></summary>
+    <section className="section music-section" id="music" aria-label="My music">
+      <p className="mono section-label">06 / Music</p>
+      <details className="fold">
+        <summary><h2>My music<span>.</span></h2></summary>
         <section aria-label="Music profiles" className="music-panel">
-          <h3>Music</h3><p>Outside of engineering, I’m a musician.</p>
+          <p>Outside of engineering, I’m a musician.</p>
           <a href="https://open.spotify.com/artist/2zsijwoHJKhocp9irolQCK?si=G5xJO0GBQO-4zUFfPVtx9Q">Spotify <Arrow diagonal/></a>
           <a href="https://www.youtube.com/@aftabmusic808">YouTube <Arrow diagonal/></a>
         </section>
       </details>
     </section>
-    <footer id="contact"><p className="mono section-label">06 / Contact</p>
+    <footer id="contact"><p className="mono section-label">07 / Contact</p>
       <div className="contact-main"><img className="portrait" src="/aftab-raza.jpg" width="150" height="150" alt="Aftab Raza" loading="lazy"/>
         <div><h2>Let’s talk<span>.</span></h2><p>For software engineering roles, research collaborations, or questions about my projects.</p>
         <div className="contact-actions">
