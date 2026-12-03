@@ -129,3 +129,15 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
     100% {left:calc(100% - 22px);bottom:-5px;width:22px;height:2px}
   }
 }
+.about-story { min-width:0; }
+.about .about-opening { max-width:45ch; margin:24px 0 16px; }
+.story-disclosure summary { cursor:pointer; display:inline-flex; align-items:center; gap:14px; min-height:44px; color:#203b85; font-size:16px; list-style:none; }
+.story-disclosure summary::-webkit-details-marker { display:none; }
+.story-disclosure summary::after { content:"+"; font:20px monospace; }
+.story-disclosure[open] summary::after { content:"−"; }
+.story-disclosure summary:hover { text-decoration:underline; text-underline-offset:4px; }
+.story-disclosure summary:focus-visible { outline:2px solid #284fcb; outline-offset:4px; }
+.story-disclosure .close-story,.story-disclosure[open] .read-story { display:none; }
+.story-disclosure[open] .close-story { display:inline; }
+.story-body { border-inline-start:2px solid #284fcb; padding-inline-start:clamp(16px,2vw,30px); }
+.about .story-body p { max-width:60ch; font-size:clamp(17px,1.35vw,22px); line-height:1.6; }

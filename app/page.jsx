@@ -66,11 +66,13 @@ export default function Home() {
       <SkillCards/>
     </section>
     <section className="section about" id="about"><p className="mono section-label">03 / About</p>
-      <details className="fold"><summary><h2>Beyond the code<span>.</span></h2></summary><div>
+      <div className="about-story"><h2>Beyond the code<span>.</span></h2>
+        <p className="about-opening">What happens between asking a question and getting an answer? Sometimes I follow the request through a network. Sometimes I follow an AI answer back to the documents it came from.</p>
+        <details className="story-disclosure"><summary><span className="read-story">Read my story</span><span className="close-story">Show less</span></summary><div className="story-body">
         <p>My path into software engineering began at Maulana Azad National Urdu University in Hyderabad, where I earned my B.Tech in Computer Science and Engineering. Writing programs in C, C++, and Python taught me to break a problem into smaller pieces. Studying algorithms, operating systems, networks, and databases helped me see how those pieces work together.</p>
         <p>I’m now pursuing an M.Tech in Cybersecurity at NIT Patna. My research looks at a question behind every connection: how does a server verify who is asking to connect? On campus, a simpler networking problem led me to build WiFi Switcher so I could stop switching connections by hand.</p>
         <p>My interest in AI and machine learning also starts with practical questions. With Paylet, I wanted to log a shared expense simply by describing it. With RAGEval, I wanted to know whether the documents an AI system retrieves actually support the answer it gives.</p>
-      </div></details>
+      </div></details></div>
     </section>
     <section className="section education" id="education">
       <p className="mono section-label">04 / Education</p>
@@ -116,6 +118,7 @@ export default function Home() {
     </footer>
   </main>;
 }
+
 
 
 
