@@ -6,6 +6,23 @@ import './pointer.css';
 export default function PointerEffects() {
   const layer = useRef(null);
   useEffect(() => {
+    const touch = matchMedia('(hover:none)');
+    const sections = document.querySelectorAll('main > section:not(.hero), main > footer');
+    let observer;
+    function sync() {
+      observer?.disconnect();
+      sections.forEach(section => section.removeAttribute('data-in-view'));
+      if (!touch.matches) return;
+      observer = new IntersectionObserver(entries => {
+        for (const entry of entries) entry.target.toggleAttribute('data-in-view',entry.isIntersecting);
+      }, {rootMargin: `-${Math.floor(innerHeight * .49)}px 0px`});
+      sections.forEach(section => observer.observe(section));
+    }
+    sync();
+    touch.addEventListener('change',sync); window.addEventListener('resize',sync);
+    return () => { observer?.disconnect(); touch.removeEventListener('change',sync); window.removeEventListener('resize',sync); };
+  }, []);
+  useEffect(() => {
     const media = matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
     const trail = layer.current;
     const hero = document.querySelector('.hero');
