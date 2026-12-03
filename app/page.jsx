@@ -32,6 +32,14 @@ export default function Home() {
       <nav aria-label="Primary"><a href="#work">Work</a><a href="#about">About</a><a className="nav-contact" href="#contact">Contact <Arrow diagonal/></a></nav>
     </header>
     <section className="hero" aria-labelledby="name">
+      <svg className="hero-traces" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        {['M1000 12 H863 L838 37 H697', 'M0 490 H198 L218 470 H342'].map(path => (
+          <g key={path}>
+            <path d={path}/>
+            <path d={path} className="trace-signal" pathLength="100"/>
+          </g>
+        ))}
+      </svg>
       <div className="intro">
         <p className="mono kicker"><span className="role-reveal"><span>Software Engineer</span></span></p>
         <h1 id="name"><span>Hi, I’m</span><span>Aftab<span className="period">.</span></span></h1>

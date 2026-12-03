@@ -141,3 +141,47 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
 .story-disclosure[open] .close-story { display:inline; }
 .story-body { border-inline-start:2px solid #284fcb; padding-inline-start:clamp(16px,2vw,30px); }
 .about .story-body p { max-width:60ch; font-size:clamp(17px,1.35vw,22px); line-height:1.6; }
+
+/* Light the section surface while keeping its text and artwork at full contrast. */
+main > :is(section, footer) { --lit-surface: #26292d; }
+main > :is(.skills, .honors) { --lit-surface: #303337; }
+main > .about { --lit-surface: #dedfe0; }
+@media (prefers-reduced-motion: no-preference) {
+  main > :is(section, footer) { transition: background-color 180ms ease-out; }
+}
+@media (hover: hover) and (pointer: fine) {
+  main > :is(section, footer):hover { background-color: var(--lit-surface); }
+}
+main > :is(section, footer):has(:focus-visible) { background-color: var(--lit-surface); }
+
+.hero { position: relative; isolation: isolate; }
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  --grid-line: rgb(204 216 232 / 7%);
+  background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+                    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 44px 44px;
+  background-position: center;
+  mask-image: radial-gradient(ellipse closest-side at center, black 12%, rgb(0 0 0 / 55%) 60%, transparent 100%);
+}
+
+.hero-traces { position:absolute; inset:0; width:100%; height:100%; z-index:-2; pointer-events:none; }
+.hero-traces path { fill:none; stroke:rgb(143 165 200 / 20%); stroke-width:1; vector-effect:non-scaling-stroke; }
+.hero-traces .trace-signal { display:none; }
+@media (prefers-reduced-motion:no-preference) {
+  .hero-traces .trace-signal {
+    display:inline; stroke:#709aff; stroke-width:1.6; stroke-linecap:round;
+    vector-effect:none; stroke-dasharray:2 102;
+    animation:circuit-pass 8s linear infinite;
+  }
+  .hero-traces g:nth-child(2) .trace-signal { animation-delay:-3.5s; }
+  @keyframes circuit-pass {
+    0% { stroke-dashoffset:2; opacity:0; }
+    8%,82% { opacity:.85; }
+    94%,100% { stroke-dashoffset:-100; opacity:0; }
+  }
+}
