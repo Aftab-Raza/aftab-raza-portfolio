@@ -131,7 +131,7 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
 }
 .about-story { min-width:0; }
 .about .about-opening { max-width:45ch; margin:24px 0 16px; }
-.story-disclosure summary { cursor:pointer; display:inline-flex; align-items:center; gap:14px; min-height:44px; color:#203b85; font-size:16px; list-style:none; }
+.story-disclosure summary { cursor:pointer; display:inline-flex; align-items:center; gap:14px; min-height:44px; padding:0 16px; border-radius:22px; background:#20365d; color:#fff; font-size:16px; list-style:none; }
 .story-disclosure summary::-webkit-details-marker { display:none; }
 .story-disclosure summary::after { content:"+"; font:20px monospace; }
 .story-disclosure[open] summary::after { content:"−"; }
@@ -143,7 +143,7 @@ header,.hero,.meta,.section,footer{padding-inline:var(--gutter)}header{height:82
 .about .story-body p { max-width:60ch; font-size:clamp(17px,1.35vw,22px); line-height:1.6; }
 
 /* Light the section surface while keeping its text and artwork at full contrast. */
-main > :is(section:not(.hero), footer) { --lit-surface: #183780; }
+main > :where(section:not(.hero), footer) { --lit-surface: #183780; }
 main > :is(.skills, .honors) { --lit-surface: #183780; }
 main > .about { --lit-surface: #a9c8ff; }
 @media (prefers-reduced-motion: no-preference) {
